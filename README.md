@@ -2,12 +2,6 @@
 
 💻 Estudante de **Análise e Desenvolvimento de Sistemas**
 
-<div>
-  <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=omrlns&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=omrlns&layout=compact&theme=dracula"/>
-</div>
-
-
 ## 🛠 Tecnologias e Stacks
 
 ### Backend
